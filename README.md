@@ -1,25 +1,28 @@
-# Kaio Leonardo
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/heading-dark.svg">
+  <img src="assets/heading-light.svg" width="100%" alt="Kaio Leonardo. Software developer building field and navigation software for the maritime industry.">
+</picture>
 
-## Let's Connect
+I work at Pronav Marine in Rio de Janeiro, writing the software that ship technicians use on board: service reports, field operations and navigation equipment checks. Most of it has to work offline, on a phone, in an engine room.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000?style=for-the-badge&logo=linkedin&logoColor=0E76A8)](https://www.linkedin.com/in/kaio-leonardoss/)
-[![GitHub](https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github&logoColor=0E76A8)](https://github.com/kaioln)
+### Selected work
 
+**[manual-campo-ais](https://kaioln.github.io/manual-campo-ais/)**
+A field manual for AIS transponders in Portuguese, focused on the Furuno FA-150. Built for technicians who need the answer at the console, not in a PDF.
+<sub>TypeScript</sub>
 
-## Skills
-![Java](https://img.shields.io/badge/Java-000?style=for-the-badge&logo=java)
-![JavaScript](https://img.shields.io/badge/JavaScript-000?style=for-the-badge&logo=javascript)
-![HTML5](https://img.shields.io/badge/HTML5-000?style=for-the-badge&logo=html5)
-![CSS3](https://img.shields.io/badge/CSS3-000?style=for-the-badge&logo=css3&logoColor=264CE4)
+**[KubeCut](https://github.com/kaioln/KubeCut)**
+Automatic video editing and captioning with AI, producing clips ready for social media.
+<sub>Python</sub>
 
+**Pronav Relatórios** (private)
+The company's operations platform: 22 official report models rendered to PDF and Word, field operations boards, fleet, timekeeping and NMEA 0183 signal reading. Web, Windows and Android from one codebase, with offline sync.
+<sub>React, Flask, PostgreSQL, Electron, Capacitor</sub>
 
-## GitHub Stats
+### Tools
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=KaioLN&theme=bear&background=000&border=30A3DC&dates=FFF)](https://git.io/streak-stats)
+TypeScript, JavaScript, React, Vite, Python, Flask, PostgreSQL, Electron, Capacitor, Playwright.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KaioLN&theme=transparent&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)
+### Contact
 
-
-## Minhas Contribuições
-
-[![Repo Card](https://github-readme-stats.vercel.app/api/pin/?username=KaioLN&repo=dio-lab-open-source&bg_color=000&border_color=30A3DC&show_icons=true&icon_color=30A3DC&title_color=E94D5F&text_color=FFF)](https://github.com/kaioln/dio-lab-open-source)
+[LinkedIn](https://www.linkedin.com/in/kaio-leonardoss/)
